@@ -134,12 +134,11 @@
             </div>
         </div>
     </div>
-
-    <!-- UPI Payment Modal -->
+<!-- Payment Modal -->
     <div id="upiPaymentModal" class="hidden fixed inset-0 bg-slate-950/80 backdrop-blur-xs z-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl text-center space-y-4">
             <div class="flex items-center justify-between">
-                <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">Instant UPI Checkout</span>
+                <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">Select Payment Method</span>
                 <button onclick="closePaymentModal()" class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 text-xs font-bold">✕</button>
             </div>
             <div>
@@ -148,34 +147,31 @@
                 <p class="text-[11px] text-slate-400">Includes 5% GST (CGST 2.5% + SGST 2.5%)</p>
             </div>
 
-            <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-2xl p-4 inline-block mx-auto">
-                <svg class="w-36 h-36 mx-auto text-slate-900" viewBox="0 0 100 100" fill="currentColor">
-                    <rect x="10" y="10" width="25" height="25" rx="3" fill="none" stroke="currentColor" stroke-width="5"/>
-                    <rect x="17" y="17" width="11" height="11" rx="1"/>
-                    <rect x="65" y="10" width="25" height="25" rx="3" fill="none" stroke="currentColor" stroke-width="5"/>
-                    <rect x="72" y="17" width="11" height="11" rx="1"/>
-                    <rect x="10" y="65" width="25" height="25" rx="3" fill="none" stroke="currentColor" stroke-width="5"/>
-                    <rect x="17" y="72" width="11" height="11" rx="1"/>
-                    <rect x="44" y="12" width="6" height="6"/><rect x="52" y="20" width="6" height="12"/>
-                    <rect x="12" y="44" width="12" height="6"/><rect x="30" y="44" width="14" height="6"/>
-                    <rect x="50" y="44" width="10" height="10" rx="2" fill="#f59e0b"/>
-                    <rect x="66" y="44" width="8" height="6"/><rect x="80" y="44" width="10" height="12"/>
-                    <rect x="44" y="62" width="6" height="14"/><rect x="56" y="66" width="12" height="6"/>
-                    <rect x="74" y="64" width="14" height="6"/><rect x="62" y="80" width="10" height="10"/>
-                    <rect x="78" y="78" width="12" height="12"/>
-                </svg>
-                <p class="text-[11px] font-semibold text-slate-500 mt-2">UPI ID: royalspice@okicici</p>
-            </div>
+           // <!-- Apna Real QR Code Image yahan lagayein -->
+            <!-- <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-2xl p-4 inline-block mx-auto">
+                <img src="my-qr.png" alt="Scan QR to Pay" class="w-36 h-36 mx-auto object-contain rounded-lg"> -->
+                <!-- Apni UPI ID yahan likhein -->
+                <!-- <p class="text-[11px] font-semibold text-slate-600 mt-2 select-all">UPI ID: aapki-upi@okaxis</p>
+            </div> -->
 
-            <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+            <!-- UPI Apps Buttons -->
+            <!-- <div class="grid grid-cols-3 gap-2 text-xs font-bold">
                 <button onclick="completeUpiPayment('GPay')" class="py-2.5 rounded-xl border border-slate-200 hover:border-blue-500 hover:bg-blue-50 text-slate-800 transition">GPay</button>
                 <button onclick="completeUpiPayment('PhonePe')" class="py-2.5 rounded-xl border border-slate-200 hover:border-purple-500 hover:bg-purple-50 text-slate-800 transition">PhonePe</button>
                 <button onclick="completeUpiPayment('Paytm')" class="py-2.5 rounded-xl border border-slate-200 hover:border-sky-500 hover:bg-sky-50 text-slate-800 transition">Paytm</button>
-            </div>
+            </div> -->
 
-            <button onclick="completeUpiPayment('UPI Instant')" class="w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition">
-                ✓ Pay Now (Simulate UPI)
-            </button>
+            <!-- Action Buttons (Online & Cash) -->
+            <!-- <div class="space-y-2 pt-1">
+                <button onclick="completeUpiPayment('UPI Paid')" class="w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition">
+                    ✓ Online Payment Done
+                </button> -->
+                
+                <!-- Naya Cash Option Button -->
+                <button onclick="completeUpiPayment('Cash')" class="w-full py-3 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs sm:text-sm shadow-md transition">
+                    💵 Pay with Cash (Counter)
+                </button>
+            </div>
         </div>
     </div>
 
